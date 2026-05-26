@@ -19,6 +19,7 @@ import {
   FieldGroup,
   FieldLabel,
 } from "@/components/ui/field"
+import { ScrollReveal } from "@/components/scroll-reveal"
 
 const services = [
   "Emergency Plumbing",
@@ -117,18 +118,20 @@ export function QuoteFormSection() {
   return (
     <section
       id="quote"
-      className="bg-background px-4 py-16 sm:px-6 sm:py-24 lg:px-8"
+      className="bg-background px-4 py-20 sm:px-6 sm:py-28 lg:px-8"
     >
       <div className="mx-auto max-w-2xl">
-        <div className="text-center">
-          <h2 className="text-2xl font-bold text-foreground sm:text-3xl">
-            Request a Quote
-          </h2>
-          <p className="mt-4 text-muted-foreground">
-            Fill out the form below and we&apos;ll get back to you as soon as
-            possible.
-          </p>
-        </div>
+        <ScrollReveal animation="fade-in-up" duration={800}>
+          <div className="text-center">
+            <h2 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
+              Request a Quote
+            </h2>
+            <p className="mt-4 text-base text-muted-foreground">
+              Fill out the form below and we&apos;ll get back to you as soon as
+              possible.
+            </p>
+          </div>
+        </ScrollReveal>
 
         <form onSubmit={handleSubmit} className="mt-10">
           <FieldGroup>
@@ -176,7 +179,7 @@ export function QuoteFormSection() {
                   id="zipcode"
                   name="zipcode"
                   type="text"
-                  placeholder="36601"
+                  placeholder="12345"
                   required
                 />
               </Field>
