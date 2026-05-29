@@ -12,10 +12,12 @@ export default function HomePage() {
       <Header />
       <main className="flex-1">
         <HeroSection />
-        <ServicesSection />
-        <TrustSection />
-        <ServiceAreaSection />
-        <QuoteFormSection />
+        <div className="pt-16">
+          <ServicesSection />
+          <TrustSection />
+          <ServiceAreaSection />
+          <QuoteFormSection />
+        </div>
       </main>
       <Footer />
     </div>

@@ -1,19 +1,36 @@
+"use client"
+
 import { Phone } from "lucide-react"
+import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { ScrollReveal } from "@/components/scroll-reveal"
 
 export function HeroSection() {
+  const [scrollY, setScrollY] = useState(0)
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrollY(window.scrollY)
+    }
+    window.addEventListener("scroll", handleScroll)
+    return () => window.removeEventListener("scroll", handleScroll)
+  }, [])
+
   return (
-    <section className="relative overflow-hidden bg-slate-950 px-4 py-24 text-white sm:px-6 sm:py-32 lg:px-8">
+    <section className="relative h-screen w-full overflow-hidden bg-slate-950 text-white">
       {/* Background Image with dark overlay for maximum text contrast */}
       <div
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-35"
-        style={{ backgroundImage: `url('/hero_bg.png')` }}
+        style={{
+          backgroundImage: `url('/hero_bg.png')`,
+          transform: `translateY(${scrollY * 0.5}px)`,
+        }}
       />
       {/* Sleek, deep-toned gradient overlay */}
       <div className="absolute inset-0 z-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-slate-900/50" />
 
-      <div className="relative z-10 mx-auto max-w-4xl text-center">
+      <div className="relative z-10 flex h-full items-center justify-center px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-4xl text-center" style={{ transform: `translateY(${scrollY * 0.3}px)` }}>
         <ScrollReveal animation="fade-in-up" duration={800}>
           <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-sky-400">
             Serving Your Area and surrounding areas
@@ -55,6 +72,7 @@ export function HeroSection() {
             </Button>
           </div>
         </ScrollReveal>
+        </div>
       </div>
     </section>
   )

@@ -59,10 +59,13 @@ export function QuoteFormSection() {
       urgencyLevel: selectedUrgency,
       problemDescription: formData.get("problem"),
       preferredContactMethod: formData.get("contact-method"),
+      source: "Plumbing Website",
+      submittedAt: new Date().toISOString(),
+      leadType: "Quote Request",
     }
 
     try {
-      const response = await fetch("http://n8n-b0kw4gogkkc4o0sswwcosk4c.34.123.144.211.sslip.io/webhook/river-city-quote", {
+      const response = await fetch("/api/quote", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
