@@ -8,7 +8,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: 'Plumbing Inc. | Fast, Reliable Plumbing in Your Area',
-  description: 'Professional plumbing services in Your Area. Emergency plumbing, drain cleaning, leak repair, water heater service & fixture installation. Call (251) 555-0148 for a free quote.',
+  description: 'Professional plumbing services in Your Area. Emergency plumbing, drain cleaning, leak repair, water heater service & fixture installation. Call (251) 555-0148 or request a quote online.',
   generator: 'v0.app',
   icons: {
     icon: [

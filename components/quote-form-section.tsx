@@ -130,8 +130,8 @@ export function QuoteFormSection() {
               Request a Quote
             </h2>
             <p className="mt-4 text-base text-muted-foreground">
-              Fill out the form below and we&apos;ll get back to you as soon as
-              possible.
+              Tell us what you need and how to reach you. We&apos;ll review the
+              details and follow up about the next step.
             </p>
           </div>
         </ScrollReveal>

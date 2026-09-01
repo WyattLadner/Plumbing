@@ -60,10 +60,11 @@ export function ServicesSection() {
       <div className="mx-auto max-w-6xl">
         <ScrollReveal animation="fade-in-up" duration={800}>
           <h2 className="text-center text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
-            Our Professional Services
+            Plumbing Services for Your Home
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-base text-muted-foreground">
-            We handle everything from quick home drain cleaning to major system installations. Fast, clean, and reliable.
+            From urgent leaks to planned fixture work, find the service you need
+            and request a straightforward quote.
           </p>
         </ScrollReveal>
 
